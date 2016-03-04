@@ -6,9 +6,11 @@ If you need some sample code and want to start as quickly as possible, just read
 For some more details you can read the [implementation details](Implementation-details).
 
 ### Release notes (beta2)
- - Added RouteHandlers to support custom handling of a request (big thanks to [Jark](https://github.com/Jark))
- - Added static file handler (big thanks to [Jark](https://github.com/Jark))
- - ...
+ - Introducing RouteHandlers
+ - RestWebServer is obsolete, see github wiki for more info
+ - Static files can be served now
+ - Basic url query strings can be used
+ - The headed demo has a testing capabilities now 
 
 ### Release notes (beta1)
  - Contains the reworked httpmessage which should be more flexible
