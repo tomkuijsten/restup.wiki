@@ -2,7 +2,9 @@
 
 To install Restup, run the following command in the  [Package Manager Console  ](http://docs.nuget.org/docs/start-here/using-the-package-manager-console) or use the Package Manager in Visual Studio.
 
-``` PM>  Install-Package Restup -Pre ```
+```
+PM>  Install-Package Restup -Pre
+```
 
 ### Create a REST controller
 
