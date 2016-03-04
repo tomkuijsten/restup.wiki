@@ -1,0 +1,1 @@
+The quickest way to get started is to take a look at the sample projects.
