@@ -1,4 +1,4 @@
-If you need some sample code and want to start as quickly as possible, just read on the the "Get started" pages:
+If you need some sample code and want to start as quickly as possible, just read the "Get started" pages:
  - [REST controllers](Get-started-(REST))
  - [Serve files](Get-started-(HTML))
  - [Custom handler](Get-started-(custom-handler))
