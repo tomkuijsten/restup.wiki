@@ -1,1 +1,2 @@
-Local communication to the server doesn't work?
+- [Local communication to the server doesn't work](http://stackoverflow.com/questions/32665847/cannot-connect-to-streamsocketlistener)
+- [SSL is not supported](https://github.com/tomkuijsten/restup/issues/31)
