@@ -13,3 +13,4 @@ OR
 Select the following capabilities in the ```Package.appxmanifest```:
  - Internet (Client)
  - Internet (Client & Server)
+ - Private Networks (Client & Server)
