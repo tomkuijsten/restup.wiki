@@ -33,6 +33,6 @@ httpServer.RegisterRoute(new StaticFileRouteHandler(@"Web"));
 await httpServer.StartServerAsync();
 ```
 
-That's it. You are now running a webserver on your Windows 10 device! You can test this by opening a browser and go to http://yourserver:8800/Web/ you index.html should be displayed.
+That's it. You are now running a webserver on your Windows 10 device! You can test this by opening a browser and go to http://yourserver:8800/ and your index.html should be displayed.
 
 
