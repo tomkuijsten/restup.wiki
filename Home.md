@@ -12,24 +12,26 @@ Use one of the following options
  - Download the dev package [here](https://ci.appveyor.com/project/tomkuijsten/restup/history)
  - Or just clone this repo and build it yourself
 
-### Release notes (beta4)
+## Release notes 
+
+#### beta4
  - Uri matching improved (#57)
  - Added gzip and deflate support (#43)
  - Removed RestWebServer (was obsolete)
  - Fixed resolution of mime-types for static file router (#38)
  - Fixed package problems in demo projects
 
-### Release notes (beta3)
+#### beta3
  - Skipped
 
-### Release notes (beta2)
+#### beta2
  - Introducing RouteHandlers
  - RestWebServer is obsolete, see github wiki for more info
  - Static files can be served now
  - Basic url query strings can be used
  - The headed demo has a testing capabilities now 
 
-### Release notes (beta1)
+#### beta1
  - Contains the reworked httpmessage which should be more flexible
  - Fixed all known bugs
  - Added headed and headless demo apps
