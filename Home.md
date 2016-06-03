@@ -5,6 +5,13 @@ If you need some sample code and want to start as quickly as possible, just read
 
 For some more details you can read the [implementation details](Implementation-details).
 
+## Get it
+Use one of the following options
+ - Use [nuget](https://www.nuget.org/packages/Restup/) in visual studio and search for "restup"
+ - Download beta4 package [here](https://ci.appveyor.com/project/tomkuijsten/restup/build/1.0.183/artifacts)
+ - Download the dev package [here](https://ci.appveyor.com/project/tomkuijsten/restup/history)
+ - Or just clone this repo and build it yourself
+
 ### Release notes (beta4)
  - Uri matching improved (#57)
  - Added gzip and deflate support (#43)
