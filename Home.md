@@ -5,6 +5,16 @@ If you need some sample code and want to start as quickly as possible, just read
 
 For some more details you can read the [implementation details](Implementation-details).
 
+### Release notes (beta4)
+ - Uri matching improved (#57)
+ - Added gzip and deflate support (#43)
+ - Removed RestWebServer (was obsolete)
+ - Fixed resolution of mime-types for static file router (#38)
+ - Fixed package problems in demo projects
+
+### Release notes (beta3)
+ - Skipped
+
 ### Release notes (beta2)
  - Introducing RouteHandlers
  - RestWebServer is obsolete, see github wiki for more info
