@@ -1,6 +1,6 @@
 [Home](https://github.com/tomkuijsten/restup/wiki)
 
-[Setup]()
+[Setup](https://github.com/tomkuijsten/restup/wiki/Setup-environment)
 
 [Samples](https://github.com/tomkuijsten/restup/wiki/Samples)
 
