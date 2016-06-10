@@ -8,7 +8,7 @@ For some more details you can read the [implementation details](Implementation-d
 ## Get it
 Use one of the following options
  - Use [nuget](https://www.nuget.org/packages/Restup/) in visual studio and search for "restup"
- - Download latest released package [here](https://ci.appveyor.com/project/tomkuijsten/restup/build/1.0.183/artifacts)
+ - Download latest released package [here](https://ci.appveyor.com/project/tomkuijsten/restup-hwwpp/history)
  - Download the dev package [here](https://ci.appveyor.com/project/tomkuijsten/restup-frwxx/history)
  - Or just clone this repo and build it yourself
 
