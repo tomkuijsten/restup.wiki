@@ -1,2 +1,3 @@
 - [Local communication to the server doesn't work because we use StreamSocketListener](http://stackoverflow.com/questions/32665847/cannot-connect-to-streamsocketlistener)
 - [SSL is not supported](https://github.com/tomkuijsten/restup/issues/31)
+- [About structs and enums as FromContent parameter in RestController](https://github.com/tomkuijsten/restup/issues/61)
