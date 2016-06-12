@@ -3,7 +3,7 @@ If you need some sample code and want to start as quickly as possible, just read
  - [Serve files](Get-started-(HTML))
  - [Custom handler](Get-started-(custom-handler))
 
-For some more details you can read the [implementation details](Implementation-details), frequently asked questions can be found at [FAQ](FAQ).
+For some more details you can read the [implementation details](Implementation-details), frequently asked questions can be found at the [FAQ](FAQ).
 
 ## Get it
 Use one of the following options
