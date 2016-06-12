@@ -10,5 +10,5 @@ Get started
 * [Custom handler](https://github.com/tomkuijsten/restup/wiki/Get-started-(custom-handler))
 
 Details
+* [FAQ](https://github.com/tomkuijsten/restup/wiki/FAQ)
 * [Implementation](https://github.com/tomkuijsten/restup/wiki/Implementation-details)
-* [Limitations](https://github.com/tomkuijsten/restup/wiki/Limitations)
