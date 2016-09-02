@@ -19,3 +19,7 @@ At the moment the StreamSocketListener in windows universal does not support SSL
 ###4. I'm using structs in one of my rest controllers and it doesn't work
 
 See this issue for the reason why this is not supported: https://github.com/tomkuijsten/restup/issues/61
+
+###5. Are you planning on supporting more content types (beside json/xml)
+
+No we don't as json and xml are the most commonly used types.
