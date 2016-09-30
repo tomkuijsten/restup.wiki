@@ -3,8 +3,8 @@
 [One pager](https://github.com/tomkuijsten/restup/wiki/One-pager)
 
 Configuration
-* [REST](https://github.com/tomkuijsten/restup/wiki/RestRouteHandler-details)
-* [Static HTML](https://github.com/tomkuijsten/restup/wiki/Get-started-(HTML))
+* [REST handler](https://github.com/tomkuijsten/restup/wiki/RestRouteHandler-details)
+* [StaticFiles handler](https://github.com/tomkuijsten/restup/wiki/Get-started-(HTML))
 * [Custom handler](https://github.com/tomkuijsten/restup/wiki/Get-started-(custom-handler))
 
 Details
