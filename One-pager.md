@@ -28,7 +28,9 @@ public class Main
       .EnableCors();
 
     var httpServer = new HttpServer(configuration);
-    return httpServer.StartServerAsync();
+    await httpServer.StartServerAsync();
+
+    // now make sure the app won't stop after this (eg use a BackgroundTaskDeferral)
   }
 }
 
