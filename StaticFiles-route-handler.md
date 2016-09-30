@@ -1,10 +1,5 @@
-### Installing the nuget package
-
-To install Restup, run the following command in the  [Package Manager Console  ](http://docs.nuget.org/docs/start-here/using-the-package-manager-console) or use the Package Manager in Visual Studio.
-
-```
-PM>  Install-Package Restup -Pre
-```
+### Setup
+Follow the steps described in the [one pager](https://github.com/tomkuijsten/restup/wiki/One-pager)
 
 ### Add files
 
@@ -23,16 +18,10 @@ Make sure your "index.html" is set to "Content" as build action.
 ### Register static file handler
 
 ```cs
-var httpServer = new HttpServer(8800);
-httpServer.RegisterRoute(new StaticFileRouteHandler(@"Web"));
+var configuration = new HttpServerConfiguration()
+  .RegisterRoute(new StaticFileRouteHandler(@"Web"));
 ```
 
-### Start server
-
-```cs
-await httpServer.StartServerAsync();
-```
-
-That's it. You are now running a webserver on your Windows 10 device! You can test this by opening a browser and go to http://yourserver:8800/ and your index.html should be displayed.
+That's it. You can test this by opening a browser and go to http://yourserver:8800/ and your index.html should be displayed.
 
 
