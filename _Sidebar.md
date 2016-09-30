@@ -3,7 +3,6 @@
 [One pager](https://github.com/tomkuijsten/restup/wiki/One-pager)
 
 Configuration
-* [Setup](https://github.com/tomkuijsten/restup/wiki/Setup-environment)
 * [Samples](https://github.com/tomkuijsten/restup/wiki/Samples)
 * [REST](https://github.com/tomkuijsten/restup/wiki/Get-started-(REST))
 * [Static HTML](https://github.com/tomkuijsten/restup/wiki/Get-started-(HTML))
