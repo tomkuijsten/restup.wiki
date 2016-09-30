@@ -3,12 +3,11 @@
 [One pager](https://github.com/tomkuijsten/restup/wiki/One-pager)
 
 Configuration
-* [Samples](https://github.com/tomkuijsten/restup/wiki/Samples)
-* [REST](https://github.com/tomkuijsten/restup/wiki/Get-started-(REST))
+* [REST](https://github.com/tomkuijsten/restup/wiki/RestRouteHandler-details)
 * [Static HTML](https://github.com/tomkuijsten/restup/wiki/Get-started-(HTML))
 * [Custom handler](https://github.com/tomkuijsten/restup/wiki/Get-started-(custom-handler))
 
 Details
+* [Samples](https://github.com/tomkuijsten/restup/wiki/Samples)
 * [FAQ](https://github.com/tomkuijsten/restup/wiki/FAQ)
-* [Implementation](https://github.com/tomkuijsten/restup/wiki/Implementation-details)
 * [beta4 to rc1](https://github.com/tomkuijsten/restup/wiki/Migrate-Beta4-to-rc1)
