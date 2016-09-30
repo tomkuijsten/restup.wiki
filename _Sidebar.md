@@ -4,8 +4,8 @@
 
 Configuration
 * [REST handler](https://github.com/tomkuijsten/restup/wiki/RestRouteHandler-details)
-* [StaticFiles handler](https://github.com/tomkuijsten/restup/wiki/Get-started-(HTML))
-* [Custom handler](https://github.com/tomkuijsten/restup/wiki/Get-started-(custom-handler))
+* [StaticFiles handler](https://github.com/tomkuijsten/restup/wiki/StaticFiles-route-handler)
+* [Custom handler](https://github.com/tomkuijsten/restup/wiki/Custom-route-handler)
 * [CORS](https://github.com/tomkuijsten/restup/wiki/CORS-configuration)
 * [Http listening port](https://github.com/tomkuijsten/restup/wiki/port-configuration)
 
