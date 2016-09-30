@@ -12,3 +12,4 @@ Get started
 Details
 * [FAQ](https://github.com/tomkuijsten/restup/wiki/FAQ)
 * [Implementation](https://github.com/tomkuijsten/restup/wiki/Implementation-details)
+* [beta4 to rc1](https://github.com/tomkuijsten/restup/wiki/Migrate-Beta4-to-rc1)
