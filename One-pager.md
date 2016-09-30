@@ -20,7 +20,7 @@ public class Main
   public async Task Run()
   {
     var restRouteHandler = new RestRouteHandler();
-    restRouteHandler.RegisterController<AsyncControllerSample>();
+    restRouteHandler.RegisterController<ParameterController>();
 
     var configuration = new HttpServerConfiguration()
       .ListenOnPort(8800)
