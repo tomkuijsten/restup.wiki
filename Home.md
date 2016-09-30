@@ -1,4 +1,6 @@
-You should always start with reading the [one pager](https://github.com/tomkuijsten/restup/wiki/One-pager) which will get you going in under 5 minutes.
+***
+**You should always start with reading the [one pager](https://github.com/tomkuijsten/restup/wiki/One-pager) which will get you going in under 5 minutes.**
+***
 
 Use the menu on the right to read more about implementation details, customization, configuration etc.
 
