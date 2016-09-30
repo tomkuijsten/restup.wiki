@@ -5,8 +5,8 @@ The "Devkoes" prefix is removed from all namespaces.
 
 ### API changes
 
-The ```cs HttpServer.RegisterRoute``` is removed.  
-The ```cs HttpServer(int port)``` is obsolete and will be removed in the stable release.
+The ```HttpServer.RegisterRoute``` is removed.  
+The ```HttpServer(int port)``` is obsolete and will be removed in the stable release.
 
 ### New HttpServer sample
 
