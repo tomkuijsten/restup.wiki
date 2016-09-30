@@ -22,6 +22,6 @@ var configuration = new HttpServerConfiguration()
   .RegisterRoute(new StaticFileRouteHandler(@"Web"));
 ```
 
-That's it. You can test this by opening a browser and go to http://yourserver:8800/ and your index.html should be displayed.
+That's it. You can test this by opening a browser and go to http://yourserver/ and your index.html should be displayed.
 
 
