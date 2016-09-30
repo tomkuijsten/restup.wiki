@@ -2,13 +2,53 @@
 About 90% of the people reading the wiki will only look the most basic sample, they'll figure out the details by themselves. To prevent you from clicking through the whole wiki to find the only mandatory steps to get things going we introduced this page. If your read this, you will have a webserver running in a couple of minutes.
 
 1. Create the project
- - Any Universal Windows app will do 
+ - Any "Universal Windows" project type will do 
 
 2. Package installation
  - Use NuGet package manager and search for "Restup", make sure "Include prerelease" is checked
  - ```Install-Package Restup -Pre```
 
-3. Update Package.appxmanifest
- - internetClient
- - internetClientServer
- - privateNetworkClientServer
+3. Update Package.appxmanifest capabilities:
+ - Internet (Client)
+ - Internet (Client & Server)
+ - Private Networks (Client & Server)
+
+4. Add code to run server
+```cs
+public class Main
+{
+  public async Task Run()
+  {
+    var restRouteHandler = new RestRouteHandler();
+    restRouteHandler.RegisterController<AsyncControllerSample>();
+
+    var configuration = new HttpServerConfiguration()
+      .ListenOnPort(8800)
+      .RegisterRoute("api", restRouteHandler)
+      .EnableCors();
+
+    var httpServer = new HttpServer(configuration);
+    return httpServer.StartServerAsync();
+  }
+}
+
+[RestController(InstanceCreationType.Singleton)]
+public class ParameterController
+{
+  public class DataReceived
+  {
+    public int ID { get; set; }
+    public string PropName { get; set; }
+  }
+
+  [UriFormat("/simpleparameter/{id}/property/{propName}")]
+  public GetResponse GetWithSimpleParameters(int id, string propName)
+  {
+    return new GetResponse(
+      GetResponse.ResponseStatus.OK,
+      new DataReceived() { ID = id, PropName = propName });
+  }
+}
+```
+
+And that's it, happy coding!
