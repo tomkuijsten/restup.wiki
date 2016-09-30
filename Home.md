@@ -1,18 +1,15 @@
-If you need some sample code and want to start as quickly as possible, just read the "Get started" pages:
- - [REST controllers](Get-started-(REST))
- - [Serve files](Get-started-(HTML))
- - [Custom handler](Get-started-(custom-handler))
+You should always start with reading the [one pager](https://github.com/tomkuijsten/restup/wiki/One-pager) which will get you going in under 5 minutes.
 
-For some more details you can read the [implementation details](Implementation-details), frequently asked questions can be found at the [FAQ](FAQ).
-
-## Get it
-Use one of the following options
- - Use [nuget](https://www.nuget.org/packages/Restup/) in visual studio and search for "restup"
- - Download latest released package [here](https://ci.appveyor.com/project/tomkuijsten/restup-hwwpp/history)
- - Download the dev package [here](https://ci.appveyor.com/project/tomkuijsten/restup-frwxx/history)
- - Or just clone this repo and build it yourself
+Use the menu on the right to read more about implementation details, customization, configuration etc.
 
 ## Release notes 
+
+#### rc1
+ - CORS is supported now (read the Wiki for configuration options)
+ - Removed "Devkoes." from namespaces
+ - Url arrays implemented (#16)
+ - Query parameters are supported (#49)
+ - Couple of api changes (beta4 to rc1), read about them [here](https://github.com/tomkuijsten/restup/wiki/Migrate-Beta4-to-rc1)
 
 #### beta4
  - Uri matching improved (#57)
