@@ -8,6 +8,7 @@ Configuration
 * [Custom handler](https://github.com/tomkuijsten/restup/wiki/Custom-route-handler)
 * [CORS](https://github.com/tomkuijsten/restup/wiki/CORS-configuration)
 * [Http listening port](https://github.com/tomkuijsten/restup/wiki/port-configuration)
+* [Logging](https://github.com/tomkuijsten/restup/wiki/Logging)
 
 Details
 * [Route prefix order](https://github.com/tomkuijsten/restup/wiki/URL-prefix-order)
