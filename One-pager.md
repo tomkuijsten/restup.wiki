@@ -13,7 +13,9 @@ About 90% of the people reading the wiki will only look the most basic sample, t
 3. Package installation
  - Use NuGet package manager and search for "Restup", make sure "Include prerelease" is checked
 
-4. Add code to run server
+4. **Optionally**, add a [logger](https://github.com/tomkuijsten/restup/wiki/Logging).
+
+5. Add code to run server
 ```cs
 public class Main
 {
