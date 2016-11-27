@@ -6,6 +6,9 @@ Use the menu on the right to read more about implementation details, customizati
 
 ## Release notes 
 
+### V1.0.0 stable
+ - Allow no location header with post response with not location specified (#90)
+
 #### rc1
  - CORS is supported now (read the Wiki for configuration options)
  - Removed "Devkoes." from namespaces
