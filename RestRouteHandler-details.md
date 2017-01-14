@@ -31,14 +31,14 @@ The return type of your method is used to determine the verb of the REST request
 * IPutResponse (update)
 * IDeleteResponse (delete)
 
-## FromBody
-You can use the `FromBodyAttribute` on a method parameter. Restup will deserialize the http request body and use that as value for the parameter.
+## FromContent
+You can use the `FromContentAttribute` on a method parameter. Restup will deserialize the http request body and use that as value for the parameter.
 
 ```cs
-public IPutResponse GetParameter([FromBody]MyDataObject data)
+public IPutResponse GetParameter([FromContent]MyDataObject data)
 ```
 
-*Note: there can only be one `FromBodyAttribute` per method and it should always be the last parameter.*
+*Note: there can only be one `FromContentAttribute` per method and it should always be the last parameter.*
 
 ## Serializing/deserializing
 There are two content types supported: xml and json. The .NET internal xml serializer is used for XML. For Json we used the incredible lib from [Newtonsoft](http://www.newtonsoft.com/json). By default all your types are serializable by both serializers. Just create a class with public properties and it will be serialized correctly.
