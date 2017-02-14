@@ -36,17 +36,17 @@ public class Main
   }
 }
 
+public class DataReceived
+{
+    public int ID { get; set; }
+    public string PropName { get; set; }
+}
+
 [RestController(InstanceCreationType.Singleton)]
 public class ParameterController
 {
-  public class DataReceived
-  {
-    public int ID { get; set; }
-    public string PropName { get; set; }
-  }
-
   [UriFormat("/simpleparameter/{id}/property/{propName}")]
-  public GetResponse GetWithSimpleParameters(int id, string propName)
+  public IGetResponse GetWithSimpleParameters(int id, string propName)
   {
     return new GetResponse(
       GetResponse.ResponseStatus.OK,
